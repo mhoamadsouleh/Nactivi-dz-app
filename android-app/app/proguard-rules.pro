@@ -1,7 +1,0 @@
--keep class com.djezzy.app.data.models.** { *; }
--keepattributes Signature
--keepattributes *Annotation*
--dontwarn okhttp3.**
--dontwarn retrofit2.**
--keep class retrofit2.** { *; }
--keep class okhttp3.** { *; }
